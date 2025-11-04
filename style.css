@@ -1,0 +1,210 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* ===== BASE ===== */
+body {
+  color: #fff;
+  background: linear-gradient(to right, #141e30, #243b55);
+  overflow-x: hidden;
+}
+
+/* ===== HEADER ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 100;
+}
+
+header h1 {
+  font-size: 1.8em;
+  font-weight: 700;
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00c6ff;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(
+      rgba(48, 20, 20, 0.845),
+      rgb(85, 36, 36)
+    ),
+    url("Codex Techno.jpeg")  center/cover no-repeat;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero h2 {
+  font-size: 3em;
+  margin-bottom: 20px;
+  color: #00c6ff;
+}
+
+.hero p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.btn {
+  background: #00c6ff;
+  color: #141e30;
+  padding: 12px 30px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #243b55;
+  transform: scale(1.05);
+}
+
+/* ===== ABOUT SECTION ===== */
+.about {
+  text-align: center;
+  padding: 100px 60px;
+  background: #fff;
+  color: #333;
+}
+
+.about h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #243b55;
+}
+
+.about p {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1.1em;
+  line-height: 1.6;
+}
+ 
+/* ===== COURSES SECTION ===== */
+.courses {
+  text-align: center;
+  padding: 100px 60px;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: #fff;
+}
+
+.courses h2 {
+  font-size: 2em;
+  margin-bottom: 40px;
+  color: #fff;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.course {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.course:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.course img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.course h3 {
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.course p {
+  color: #e5e5e5;
+  font-size: 0.95em;
+  line-height: 1.5;
+}
+
+
+/* ===== REGISTER SECTION ===== */
+.register {
+  text-align: center;
+  padding: 100px 40px;
+  background: #fff;
+  color: #243b55;
+}
+
+.register h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.register p {
+  font-size: 1.1em;
+  margin-bottom: 30px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #141e30;
+  text-align: center;
+  padding: 25px;
+  font-size: 0.9em;
+  color: #ccc;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero h2 {
+    font-size: 2.2em;
+  }
+}
